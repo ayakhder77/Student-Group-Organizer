@@ -1,0 +1,3 @@
+S05  |  Youssef  | ALG204
+S13  |  Hany     | ALG204,PHYS101
+S09  |  Walid    | PHYS101
